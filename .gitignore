@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Production build
+client/dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs & Database runtime files
+*.log
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm

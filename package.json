@@ -1,0 +1,34 @@
+{
+  "name": "solcoin-mainnet",
+  "version": "1.0.0",
+  "description": "Solcoin Official Blockchain Mainnet Core & Ecosystem",
+  "main": "node/server.js",
+  "scripts": {
+    "node": "node node/server.js",
+    "dev:node": "node --watch node/server.js",
+    "client": "npm --prefix client run dev",
+    "start": "concurrently \"npm run node\" \"npm run client\"",
+    "build:client": "npm --prefix client run build"
+  },
+  "keywords": [
+    "blockchain",
+    "mainnet",
+    "solcoin",
+    "evm",
+    "crypto",
+    "smart-contracts"
+  ],
+  "author": "Solcoin Core Team",
+  "license": "MIT",
+  "dependencies": {
+    "@ethereumjs/common": "^3.1.2",
+    "@ethereumjs/tx": "^4.1.2",
+    "better-sqlite3": "^13.0.3",
+    "concurrently": "^9.1.0",
+    "cors": "^2.8.5",
+    "ethereumjs-util": "^7.1.5",
+    "ethers": "^6.13.2",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

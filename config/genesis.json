@@ -1,0 +1,43 @@
+{
+  "config": {
+    "chainId": 7788,
+    "chainName": "Solcoin Mainnet",
+    "symbol": "SOLC",
+    "decimals": 18,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "clique": {
+      "period": 2,
+      "epoch": 30000
+    }
+  },
+  "difficulty": "0x1",
+  "gasLimit": "0x1c9c380",
+  "alloc": {
+    "0x70997970C51812dc3A010C7d01b50e0d17dc79C8": {
+      "balance": "0x1B1AE4D6E2EF5000000000000",
+      "comment": "Genesis Reserve (500,000,000 SOLC)"
+    },
+    "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC": {
+      "balance": "0x10F0CF064DD59200000000000",
+      "comment": "Ecosystem & Staking Fund (300,000,000 SOLC)"
+    },
+    "0x90F79bf6EB2c4f870365E785982E1f101E93b906": {
+      "balance": "0xB4695944E454000000000000",
+      "comment": "Public Liquidity & Community (200,000,000 SOLC)"
+    },
+    "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266": {
+      "balance": "0x56BC75E2D63100000",
+      "comment": "Default Genesis Test Admin (100 SOLC)"
+    }
+  },
+  "extraData": "0x0000000000000000000000000000000000000000000000000000000000000000f39Fd6e51aad88F6F4ce6aB8827279cffFb922660000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+}

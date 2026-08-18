@@ -1,0 +1,12 @@
+name = "solcoin-escrow-worker"
+main = "worker.ts"
+compatibility_date = "2024-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "solcoin_escrow_db"
+database_id = "your-d1-database-uuid"
+
+[vars]
+CHAIN_ID = "7788"
+RPC_URL = "http://127.0.0.1:8545"
